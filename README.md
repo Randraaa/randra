@@ -11,5 +11,5 @@
 <br />
 
 <p align="center">
-  <img src="https://ray.so/KHINxOB" alt="Developer Code" />
+  <img src="ray-so-export.png" alt="Developer Code" />
 </p>
